@@ -170,6 +170,7 @@ in
     ghostty
     iputils
     opencode
+    xvfb-run
 
     # ========== File Management ==========
     kdePackages.dolphin
